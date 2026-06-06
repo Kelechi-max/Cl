@@ -1,0 +1,6 @@
+{
+  "name": "Android Calendar and Tasks",
+  "description": "A highly interactive Android Calendar and Tasks application with monthly, split-agenda, and scheduled event views, complete with a task manager and event creator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
